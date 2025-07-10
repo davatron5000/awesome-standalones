@@ -332,7 +332,7 @@
     "url": "https://darn.es/play-button-web-component",
     "script": "npm install @daviddarnes/play-button",
     "snippet": "<play-button><button>Play me</button><audio src='...'></audio></play-button>"
-  }, 
+  },
   {
     "name": "youtube-player",
     "repo": "https://github.com/alanwsmith/youtube-player.alanwsmith.com",
@@ -411,5 +411,13 @@
     "url": "https://slide-deck.netlify.app/",
     "script": "npm install @oddbird/slide-deck",
     "snippet": "<slide-deck><header><h1>This is a slide show</h1></header><div><h2>Each child is a slide</h2></div></slide-deck>"
+  },
+  {
+    "name": "syntax-highlight",
+    "category": "design",
+    "repo": "https://github.com/andreruffert/syntax-highlight-element",
+    "url": "https://andreruffert.github.io/syntax-highlight-element/",
+    "script": "npm install syntax-highlight-element",
+    "snippet": "<syntax-highlight language='js'>console.log('hi');</syntax-highlight>"
   }
 ]
