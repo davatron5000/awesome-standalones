@@ -92,7 +92,7 @@
   {
     "name": "pwa-install",
     "category": "custom",
-    "repo": "https://github.com/pwa-builder/pwa-install"
+    "repo": "https://github.com/khmyznikov/pwa-install"
   },
   {
     "name": "l-i",
@@ -332,7 +332,7 @@
     "url": "https://darn.es/play-button-web-component",
     "script": "npm install @daviddarnes/play-button",
     "snippet": "<play-button><button>Play me</button><audio src='...'></audio></play-button>"
-  }, 
+  },
   {
     "name": "youtube-player",
     "repo": "https://github.com/alanwsmith/youtube-player.alanwsmith.com",
