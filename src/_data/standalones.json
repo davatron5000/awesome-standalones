@@ -411,5 +411,12 @@
     "url": "https://slide-deck.netlify.app/",
     "script": "npm install @oddbird/slide-deck",
     "snippet": "<slide-deck><header><h1>This is a slide show</h1></header><div><h2>Each child is a slide</h2></div></slide-deck>"
+  },
+  {
+    "name": "dataloupe-table",
+    "category": "custom",
+    "repo": "https://github.com/aurelio-nakamura/dataloupe",
+    "url": "https://aurelio-nakamura.github.io/dataloupe/embed/",
+    "snippet": "<script type='module' src='https://cdn.jsdelivr.net/gh/aurelio-nakamura/dataloupe/dist/dataloupe-element.js'></script>\n<dataloupe-table src='data.csv'></dataloupe-table>"
   }
 ]
