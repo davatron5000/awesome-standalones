@@ -1,6 +1,6 @@
 # Awesome Standalones [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of **66** awesome framework-agnostic standalone web components
+> A curated list of **67** awesome framework-agnostic standalone web components
 
 ## Element Extensions
 
@@ -54,6 +54,7 @@ Useful little Web Components.
 - [`<is-playing>`](https://darn.es/is-playing-web-component)
 - [`<live-filter>`](https://darn.es/live-filter-web-component)
 - [`<log-form>`](https://github.com/knowler/log-form-element)
+- [`<ngx-progress>`](https://kken94.github.io/ngx-progress/element.html)
 - [`<print-button>`](https://codepen.io/nonsalant/pen/yyBmeBp)
 - [`<sample-input>`](https://darn.es/sample-input-web-component)
 - [`<slide-deck>`](https://slide-deck.netlify.app/)
