@@ -1,0 +1,431 @@
+[
+  {
+    "name": "details-dialog",
+    "category": "extensions",
+    "repo": "https://github.com/github/details-dialog-element"
+  },
+  {
+    "name": "details-menu",
+    "category": "extensions",
+    "repo": "https://github.com/github/details-menu-element"
+  },
+  {
+    "name": "file-drop",
+    "category": "forms",
+    "repo": "https://github.com/GoogleChromeLabs/file-drop"
+  },
+  {
+    "name": "local-time",
+    "category": "time",
+    "repo": "https://github.com/github/time-elements"
+  },
+  {
+    "name": "relative-time",
+    "category": "time",
+    "repo": "https://github.com/github/time-elements"
+  },
+  {
+    "name": "time-ago",
+    "category": "time",
+    "repo": "https://github.com/github/time-elements"
+  },
+  {
+    "name": "clipboard-copy",
+    "category": "utilities",
+    "repo": "https://github.com/github/clipboard-copy-element"
+  },
+  {
+    "name": "input-knob",
+    "category": "forms",
+    "repo": "https://github.com/GoogleChromeLabs/input-knob"
+  },
+  {
+    "name": "lite-youtube",
+    "category": "media",
+    "repo": "https://github.com/paulirish/lite-youtube-embed"
+  },
+  {
+    "name": "model-viewer",
+    "category": "media",
+    "repo": "https://github.com/GoogleWebComponents/model-viewer"
+  },
+  {
+    "name": "pinch-zoom",
+    "category": "media",
+    "repo": "https://github.com/GoogleChromeLabs/pinch-zoom"
+  },
+  {
+    "name": "range-slider",
+    "category": "forms",
+    "repo": "https://github.com/andreruffert/range-slider-element"
+  },
+  {
+    "name": "tab-container",
+    "category": "extensions",
+    "repo": "https://github.com/github/tab-container-element"
+  },
+  {
+    "name": "task-lists",
+    "category": "extensions",
+    "repo": "https://github.com/github/task-lists-element"
+  },
+  {
+    "name": "two-up",
+    "category": "media",
+    "repo": "https://github.com/GoogleChromeLabs/two-up"
+  },
+  {
+    "name": "dark-mode-toggle",
+    "category": "design",
+    "repo": "https://github.com/GoogleChromeLabs/dark-mode-toggle"
+  },
+  {
+    "name": "katex-display",
+    "category": "custom",
+    "repo": "https://github.com/justinfagnani/katex-elements"
+  },
+  {
+    "name": "html-include",
+    "category": "custom",
+    "repo": "https://www.npmjs.com/package//html-include-element"
+  },
+  {
+    "name": "pwa-install",
+    "category": "custom",
+    "repo": "https://github.com/pwa-builder/pwa-install"
+  },
+  {
+    "name": "l-i",
+    "category": "design",
+    "repo": "https://github.com/lekoala/last-icon"
+  },
+  {
+    "name": "spacer-gif",
+    "category": "novelty",
+    "repo": "https://github.com/erikkroes/spacer-gif"
+  },
+  {
+    "name": "chess-board",
+    "category": "novelty",
+    "url": "https://justinfagnani.github.io/chessboard-element/"
+  },
+  {
+    "name": "accordion-container",
+    "category": "extensions",
+    "repo": "https://github.com/levimcg/accordion-container-element",
+    "url": "https://codepen.io/levimcg/pen/ZEYapRY"
+  },
+  {
+    "name": "aeon-datepicker",
+    "category": "forms",
+    "repo": "https://github.com/lamplightdev/aeon"
+  },
+  {
+    "name": "bt-device",
+    "category": "custom",
+    "repo": "https://github.com/mattdsteele/bt-device"
+  },
+  {
+    "name": "scroll-shadow",
+    "category": "design",
+    "repo": "https://github.com/ingmarh/scroll-shadow-element"
+  },
+  {
+    "name": "flex-grid",
+    "category": "design",
+    "repo": "https://github.com/lekoala/flex-grid"
+  },
+  {
+    "name": "feedback-component",
+    "category": "forms",
+    "repo": "https://github.com/RamseyInHouse/feedback-component"
+  },
+  {
+    "name": "image-compare",
+    "category": "extensions",
+    "url": "https://image-compare-component.netlify.app"
+  },
+  {
+    "name": "slide-show",
+    "category": "extensions",
+    "url": "https://stephen.band/slide-show/"
+  },
+  {
+    "name": "details-utils",
+    "category": "extensions",
+    "repo": "https://github.com/zachleat/details-utils"
+  },
+  {
+    "name": "show-password-toggle",
+    "category": "forms",
+    "repo": "https://github.com/sunnywalker/show-password-toggle"
+  },
+  {
+    "name": "easy-row",
+    "category": "design",
+    "repo": "https://github.com/compmeist/easy-row"
+  },
+  {
+    "name": "no-spoilers",
+    "category": "custom",
+    "repo": "https://github.com/andrico1234/no-spoilers",
+    "script": "npm i no-spoilers",
+    "snippet": "<no-spoilers><details><p>This is a spoiler</p></details></no-spoilers>"
+  },
+  {
+    "name": "autosize-textarea",
+    "category": "extensions",
+    "repo": "https://github.com/andrico1234/autosize-textarea",
+    "script": "npm i autosize-textarea",
+    "snippet": "<autosize-textarea><textarea rows='1' placeholder='Type something here...'></textarea></autosize-textarea>"
+  },
+  {
+    "name": "link-preview",
+    "category": "extensions",
+    "repo": "https://github.com/rg-wood/link-preview",
+    "script": "npm i @grislyeye/link-preview",
+    "snippet": "<link-preview><a href='#fragment'>Link</a></link-preview>"
+  },
+  {
+    "name": "vellum-dice",
+    "category": "novelty",
+    "repo": "https://github.com/grislyeye/vellum-dice",
+    "script": "npm i vellum-dice",
+    "snippet": "<vellum-dice animation>2d6+3</vellum-dice>"
+  },
+  {
+    "name": "typesense-minibar",
+    "category": "forms",
+    "repo": "https://github.com/jquery/typesense-minibar",
+    "url": "https://jquery.github.io/typesense-minibar/demo/",
+    "snippet": "<typesense-minibar><form role='search' action='https://duckduckgo.com'><input type='search' name='q' placeholder='Search...'><input type='hidden' name='sites' value='example.org'></form></typesense-minibar>"
+  },
+  {
+    "name": "plucky-underline",
+    "category": "novelty",
+    "repo": "https://github.com/Noleli/plucky-underline",
+    "url": "https://noahliebman.net/projects/plucky-underline/",
+    "snippet": "<a href='example.html'><plucky-underline>Example</plucky-underline></a>"
+  },
+  {
+    "name": "place-holder",
+    "category": "custom",
+    "repo": "https://github.com/Noleli/place-holder",
+    "script": "npm i @noleli/place-holder"
+  },
+  {
+    "name": "bluesky-post",
+    "repo": "https://github.com/daviddarnes/bluesky-post",
+    "category": "media",
+    "url": "https://darn.es/bluesky-post-web-component",
+    "script": "npm install @daviddarnes/bluesky-post",
+    "snippet": "<bluesky-post><a href='https://bsky.app/...'>Discuss on Bluesky</a></bluesky-post>"
+  },
+  {
+    "name": "bluesky-replies",
+    "repo": "https://github.com/daviddarnes/bluesky-replies",
+    "category": "media",
+    "url": "https://darn.es/bluesky-replies-web-component",
+    "script": "npm install @daviddarnes/bluesky-replies",
+    "snippet": "<bluesky-replies><a href='https://bsky.app/...'>Discuss on Bluesky</a></bluesky-replies>"
+  },
+  {
+    "name": "duration-property",
+    "repo": "https://github.com/daviddarnes/duration-property",
+    "category": "utilities",
+    "url": "https://darn.es/duration-property-web-component",
+    "script": "npm install @daviddarnes/duration-property",
+    "snippet": "<duration-property><audio src='...'></audio></duration-property>"
+  },
+  {
+    "name": "heading-anchors",
+    "repo": "https://github.com/daviddarnes/heading-anchors",
+    "category": "extensions",
+    "url": "https://darn.es/heading-anchors-web-component",
+    "script": "npm install @daviddarnes/heading-anchors",
+    "snippet": "<heading-anchors><h2 id='heading'>Heading</h2></heading-anchors>"
+  },
+  {
+    "name": "is-playing",
+    "repo": "https://github.com/daviddarnes/is-playing",
+    "category": "utilities",
+    "url": "https://darn.es/is-playing-web-component",
+    "script": "npm install @daviddarnes/is-playing",
+    "snippet": "<is-playing><audio src='...'></audio></is-playing>"
+  },
+  {
+    "name": "live-filter",
+    "repo": "https://github.com/daviddarnes/live-filter",
+    "category": "utilities",
+    "url": "https://darn.es/live-filter-web-component",
+    "script": "npm install @daviddarnes/live-filter",
+    "snippet": "<live-filter><input type='search'><ul><li>...</ul></live-filter>"
+  },
+  {
+    "name": "random-source",
+    "repo": "https://github.com/daviddarnes/random-source",
+    "category": "extensions",
+    "url": "https://darn.es/random-source-web-component",
+    "script": "npm install @daviddarnes/random-source",
+    "snippet": "<random-source><audio controls><source src='...' /><source src='...' /></audio></random-source>"
+  },
+  {
+    "name": "code-pen",
+    "repo": "https://github.com/daviddarnes/code-pen",
+    "category": "media",
+    "url": "https://darn.es/code-pen-web-component",
+    "script": "npm install @daviddarnes/code-pen",
+    "snippet": "<code-pen><pre><code>&lt;p&gt;Hello world&lt;/p&gt;</code></pre></code-pen>"
+  },
+  {
+    "name": "contrast-details",
+    "repo": "https://github.com/daviddarnes/contrast-details",
+    "category": "novelty",
+    "url": "https://darn.es/contrast-details-web-component",
+    "script": "npm install @daviddarnes/contrast-details",
+    "snippet": "<contrast-details style='--foreground: #444; --background: #ccc'></contrast-details>"
+  },
+  {
+    "name": "link-peek",
+    "repo": "https://github.com/daviddarnes/link-peek",
+    "category": "extensions",
+    "url": "https://darn.es/link-peek-web-component",
+    "script": "npm install @daviddarnes/link-peek",
+    "snippet": "<template id='link-peek-template'><p data-key='data.description'></p></template>\n<link-peek api='https://api.microlink.io/?url=${link}'><a href='https://darn.es'>David Darnes</a></link-peek>"
+  },
+  {
+    "name": "mastodon-post",
+    "repo": "https://github.com/daviddarnes/mastodon-post",
+    "category": "media",
+    "url": "https://darn.es/mastodon-post-web-component",
+    "script": "npm install @daviddarnes/mastodon-post",
+    "snippet": "<mastodon-post><a href='https://mastodon.social/...'>Discuss on Mastodon</a></mastodon-post>"
+  },
+  {
+    "name": "share-button",
+    "repo": "https://github.com/daviddarnes/share-button",
+    "category": "extensions",
+    "url": "https://darn.es/share-button-web-component",
+    "script": "npm install @daviddarnes/share-button",
+    "snippet": "<share-button><button>Share</button></share-button>"
+  },
+  {
+    "name": "storage-form",
+    "repo": "https://github.com/daviddarnes/storage-form",
+    "category": "utilities",
+    "url": "https://darn.es/storage-form-web-component",
+    "script": "npm install @daviddarnes/storage-form",
+    "snippet": "<storage-form><input type='text' name='example' /></storage-form>"
+  },
+  {
+    "name": "sample-input",
+    "repo": "https://github.com/daviddarnes/sample-input",
+    "category": "utilities",
+    "url": "https://darn.es/sample-input-web-component",
+    "script": "npm install @daviddarnes/sample-input",
+    "snippet": "<sample-input><input type='file'><audio controls></audio></sample-input>"
+  },
+  {
+    "name": "play-button",
+    "repo": "https://github.com/daviddarnes/play-button",
+    "category": "extensions",
+    "url": "https://darn.es/play-button-web-component",
+    "script": "npm install @daviddarnes/play-button",
+    "snippet": "<play-button><button>Play me</button><audio src='...'></audio></play-button>"
+  }, 
+  {
+    "name": "youtube-player",
+    "repo": "https://github.com/alanwsmith/youtube-player.alanwsmith.com",
+    "category": "media",
+    "url": "https://youtube-player.alanwsmith.com/",
+    "snippet": "<youtube-player :video=\"dQw4w9WgXcQ\"><youtube-player>"
+  },
+  {
+    "name": "visual-viewport",
+    "category": "utilities",
+    "repo": "https://github.com/jbasoo/visual-viewport",
+    "url": "https://jamesbasoo.com/visual-viewport/",
+    "snippet": "<visual-viewport data-position='center-center' popover='manual' id='visual-viewport'></visual-viewport>"
+  },
+  {
+    "name": "if-/or-/else-",
+    "category": "design",
+    "repo": "https://github.com/sakamies/conditional-elements",
+    "snippet": "<input name='animal'><if- name='animal' value='Giraffe'>Giraffes are awesome!</if->"
+  },
+  {
+    "name": "log-form",
+    "repo": "https://github.com/knowler/log-form-element",
+    "category": "utilities",
+    "script": "npx jsr add @knowler/log-form-element",
+    "snippet": "<log-form><form><label>Pizza toppings <input name=pizza-toppings></label><button>Submit</button></form></log-form>"
+  },
+  {
+    "name": "print-button",
+    "category": "utilities",
+    "repo": "https://github.com/nonsalant/print-button",
+    "url": "https://codepen.io/nonsalant/pen/yyBmeBp",
+    "snippet": "<print-button print-target='.element-to-print'>Print</print-button>"
+  },
+  {
+    "name": "toggle-categories",
+    "category": "forms",
+    "repo": "https://github.com/nonsalant/toggle-categories",
+    "url": "https://codepen.io/nonsalant/pen/OPJLJoL",
+    "snippet": "<toggle-categories> <ul><li> <span>Category Name</span> <ul><li><label><input type=checkbox>Item</label></li></ul> </li></ul> </toggle-categories>"
+  },
+  {
+    "name": "filter-",
+    "category": "utilities",
+    "repo": "https://github.com/sakamies/filter-element",
+    "snippet": "<form><input type='search'><filter->Elements to filter here</filter-></form>"
+  },
+  {
+    "name": "admin-bar",
+    "category": "novelty",
+    "repo": "https://github.com/wbrowar/admin-bar-component",
+    "script": "npm install admin-bar-component",
+    "snippet": "<admin-bar show-greeting show-environment show-logout><admin-bar-button button-href='#'>Link</admin-bar-button></admin-bar>",
+    "url": "https://wbrowar.com/web-components/admin-bar-component"
+  },
+  {
+    "name": "browser-support",
+    "category": "utilities",
+    "repo": "https://github.com/oddbird/browser-support",
+    "url": "https://oddbird.github.io/browser-support/",
+    "script": "npm install @oddbird/browser-support",
+    "snippet": "<browser-support><a href='[feature-link]'>Browser support for [feature]</a></browser-support>"
+  },
+  {
+    "name": "track-list",
+    "category": "media",
+    "repo": "https://github.com/mirisuzanne/track-list",
+    "url": "https://mirisuzanne.github.io/track-list/demo.html",
+    "script": "npm install @terriblemia/track-list",
+    "snippet": "<track-list><ol slot='tracks'><li><audio controls src='…'></audio></li><li><audio controls src='…'></audio></li></ol></track-list>"
+  },
+  {
+    "name": "slide-deck",
+    "category": "utilities",
+    "repo": "https://github.com/oddbird/slide-deck",
+    "url": "https://slide-deck.netlify.app/",
+    "script": "npm install @oddbird/slide-deck",
+    "snippet": "<slide-deck><header><h1>This is a slide show</h1></header><div><h2>Each child is a slide</h2></div></slide-deck>"
+  },
+  {
+    "name": "ngx-progress",
+    "category": "utilities",
+    "repo": "https://github.com/kKen94/ngx-progress",
+    "url": "https://kken94.github.io/ngx-progress/element.html",
+    "script": "npm install @kken94/ngx-progress",
+    "snippet": "<ngx-progress bar-height='2px'></ngx-progress>"
+  },
+  {
+    "name": "weather-tomorrow-card",
+    "category": "utilities",
+    "repo": "https://github.com/sunnyprence1-ux/weather-tomorrow-widget",
+    "url": "https://weathertomorrow.me",
+    "script": "https://cdn.jsdelivr.net/gh/sunnyprence1-ux/weather-tomorrow-widget@main/dist/weather-tomorrow-card.js",
+    "snippet": "<weather-tomorrow-card city=\"delhi\"></weather-tomorrow-card>"
+  }
+]
