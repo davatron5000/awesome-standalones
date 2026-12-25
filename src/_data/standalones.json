@@ -419,5 +419,13 @@
     "url": "https://kken94.github.io/ngx-progress/element.html",
     "script": "npm install @kken94/ngx-progress",
     "snippet": "<ngx-progress bar-height='2px'></ngx-progress>"
+  },
+  {
+    "name": "oversia-ai-notice",
+    "category": "custom",
+    "repo": "https://github.com/sentinel-governance/ai-notice",
+    "url": "https://oversia.ai/ai-notice",
+    "script": "npm install oversia-ai-notice",
+    "snippet": "<oversia-ai-notice></oversia-ai-notice>"
   }
 ]
