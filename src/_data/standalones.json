@@ -419,5 +419,12 @@
     "url": "https://kken94.github.io/ngx-progress/element.html",
     "script": "npm install @kken94/ngx-progress",
     "snippet": "<ngx-progress bar-height='2px'></ngx-progress>"
+  },
+  {
+    "name": "continuity-editor",
+    "category": "custom",
+    "repo": "https://github.com/jatoran/continuity",
+    "script": "npm install @continuity-editor/editor",
+    "snippet": "<continuity-editor aria-label='Project notes'></continuity-editor>"
   }
 ]
