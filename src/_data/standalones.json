@@ -368,6 +368,13 @@
     "snippet": "<print-button print-target='.element-to-print'>Print</print-button>"
   },
   {
+    "name": "tide-slider",
+    "category": "forms",
+    "repo": "https://github.com/Yvsleyen00941/tide-slider",
+    "url": "https://yorben.me/slider/",
+    "snippet": "<tide-slider value='60'></tide-slider>"
+  },
+  {
     "name": "toggle-categories",
     "category": "forms",
     "repo": "https://github.com/nonsalant/toggle-categories",
