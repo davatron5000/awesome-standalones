@@ -419,5 +419,13 @@
     "url": "https://kken94.github.io/ngx-progress/element.html",
     "script": "npm install @kken94/ngx-progress",
     "snippet": "<ngx-progress bar-height='2px'></ngx-progress>"
+  },
+  {
+    "name": "nano-pay",
+    "category": "utilities",
+    "repo": "https://github.com/dhyabi2/nano-pay-element",
+    "url": "https://dhyabi2.github.io/nano-pay-element/",
+    "script": "npm install https://github.com/dhyabi2/nano-pay-element/releases/download/v0.1.0/nano-pay-element-0.1.0.tgz",
+    "snippet": "<nano-pay account='nano_...' amount='0.25' label='My Shop'></nano-pay>"
   }
 ]
