@@ -419,5 +419,13 @@
     "url": "https://kken94.github.io/ngx-progress/element.html",
     "script": "npm install @kken94/ngx-progress",
     "snippet": "<ngx-progress bar-height='2px'></ngx-progress>"
+  },
+  {
+    "name": "world-draughts-board",
+    "category": "novelty",
+    "repo": "https://github.com/Machine4321/world-draughts-toolkit",
+    "url": "https://machine4321.github.io/world-draughts-toolkit/",
+    "script": "npm install world-draughts-toolkit",
+    "snippet": "<world-draughts-board variant='10x10'></world-draughts-board>"
   }
 ]
