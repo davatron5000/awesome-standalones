@@ -419,5 +419,13 @@
     "url": "https://kken94.github.io/ngx-progress/element.html",
     "script": "npm install @kken94/ngx-progress",
     "snippet": "<ngx-progress bar-height='2px'></ngx-progress>"
+  },
+  {
+    "name": "weather-tomorrow-card",
+    "category": "utilities",
+    "repo": "https://github.com/sunnyprence1-ux/weather-tomorrow-widget",
+    "url": "https://weathertomorrow.me",
+    "script": "https://cdn.jsdelivr.net/gh/sunnyprence1-ux/weather-tomorrow-widget@main/dist/weather-tomorrow-card.js",
+    "snippet": "<weather-tomorrow-card city=\"delhi\"></weather-tomorrow-card>"
   }
 ]
