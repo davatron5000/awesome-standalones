@@ -419,5 +419,12 @@
     "url": "https://kken94.github.io/ngx-progress/element.html",
     "script": "npm install @kken94/ngx-progress",
     "snippet": "<ngx-progress bar-height='2px'></ngx-progress>"
+  },
+  {
+    "name": "tokino-review-button",
+    "category": "utilities",
+    "repo": "https://github.com/b48293920-boop/tokino-review-button",
+    "url": "https://b48293920-boop.github.io/tokino-review-button/",
+    "snippet": "<tokino-review-button place-id='YOUR_GOOGLE_PLACE_ID'></tokino-review-button>"
   }
 ]
